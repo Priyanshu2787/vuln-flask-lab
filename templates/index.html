@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+    <title>XSS Test</title>
+</head>
+<body>
+    <h2>Enter a comment:</h2>
+    <form method="GET">
+        <input name="comment" type="text" placeholder="Try a script...">
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Output:</h3>
+    <p>{{ comment|safe }}</p>
+</body>
+</html>
